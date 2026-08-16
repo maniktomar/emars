@@ -1,4 +1,16 @@
+<div align="center">
+
 # EMARS
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=E17055&center=true&vCenter=true&width=760&lines=Enterprise+Multi-Agent+Support;RAG+%2B+ReAct+%2B+Critic;FastAPI+and+Next.js;OpenTelemetry+Tracing)](https://git.io/typing-svg)
+
+**Enterprise Multi-Agent Resolution System: an AI support copilot for IT and HR requests, with retrieval, tool actions, and a critic reviewing every answer.**
+
+![stack](https://img.shields.io/badge/stack-FastAPI+%2B+Next.js-000000?style=for-the-badge&logo=nextdotjs) ![agents](https://img.shields.io/badge/agents-router+rag+action+critic-e17055?style=for-the-badge&logo=probot) ![tests](https://img.shields.io/badge/tests-21+passing-00b894?style=for-the-badge&logo=pytest) ![cloud](https://img.shields.io/badge/cloud-GCP+Cloud+Run-4285f4?style=for-the-badge&logo=googlecloud)
+
+</div>
+
+---
 
 Enterprise Multi-Agent Resolution System is a demo-ready AI support copilot for IT and HR employee requests.
 
